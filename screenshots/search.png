@@ -1,0 +1,216 @@
+
+# 🎬 Movie Explorer
+
+A responsive Movie Explorer web application that allows users to search movies in real-time using the OMDb API.
+
+🔗 **Live Demo:** https://github.com/Tejaswini462/movie-explorer
+
+## 🚀 Features
+
+- 🔍 Search movies by name
+- 🎥 View poster, title, and release year
+- 📄 Click movie to view detailed information
+- ⭐ Add/Remove favorites
+- 💾 Persistent favorites using LocalStorage
+- 📱 Fully responsive design
+- ⚠️ Error handling for invalid searches
+
+- ## 🛠️ Tech Stack
+
+- HTML
+- CSS
+- JavaScript (Fetch API)
+- OMDb API
+- LocalStorage
+
+---
+## 📸 Screenshots
+
+### 🔎 Search Results
+![Search Screenshot](screenshots/search.png)
+
+### ⭐ Favorites Section
+![Favorites Screenshot](screenshots/favorites.png)
+
+
+## 📦 How to Run Locally
+
+1. Clone the repository
+2. Open `index.html` in browser
+3. Add your OMDb API key inside `script.js`
+
+---
+
+## 🌐 API Used
+
+OMDb API – Open Movie Database API
+
+---
+
+## 👩‍💻 Author
+
+Tejaswini Dunaboyina
+
+Click Commit changes.
+
+📸 STEP 3: Add Screenshots
+📷 Take Screenshots
+
+Open your live site
+
+Take:
+
+Search results screenshot
+
+Favorites screenshot
+
+📁 Create Folder in Repo
+
+Click Add file
+
+Click Create new file
+
+Type:
+
+screenshots/search.png
+
+Upload image.
+
+Repeat for:
+
+screenshots/favorites.png
+
+Commit changes.
+
+🏆 Your GitHub Will Now Look Professional
+
+When someone opens your repo, they will see:
+
+✔ Clean description
+✔ Features list
+✔ Tech stack
+✔ Screenshots
+✔ Live demo link
+
+This makes recruiters impressed immediately.
+
+🔥 Extra Professional Tip
+
+At top of README, you can add badges like:
+
+![HTML](https://img.shields.io/badge/HTML-5-orange)
+![CSS](https://img.shields.io/badge/CSS-3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-ES6-yellow)
+🚀 After This
+
+You officially have:
+
+Public project
+
+API integration
+
+State management
+
+Live demo
+
+Professional README
+
+This is strong for internships 💯
+
+If you want, next we can:
+
+Improve UI to modern Netflix-style theme
+
+Add pagination
+
+Convert to Spring Boot full stack
+
+Create another API project for your portfolio
+
+Tell me what we build next 😎
+
+i hava created README.md file but how to upload the photos when i enter some text and after that when i creat a new file for screenshots everything disappears
+
+Ahhh 👌 I understand exactly what’s happening.
+
+When you are editing README.md and then click “Create new file”, GitHub leaves the README edit page — so your unsaved text disappears.
+
+This is normal behavior.
+
+Don’t worry. I’ll show you the correct way step-by-step 👇
+
+✅ CORRECT ORDER (Very Important)
+🔹 STEP 1: First Save README Properly
+
+Open README.md
+
+Paste your content
+
+Scroll down
+
+Click Commit changes
+
+⚠️ DO NOT go to “Create new file” before committing.
+
+✅ STEP 2: Now Upload Screenshots
+
+After README is saved:
+
+Click Add file
+
+Click Upload files
+
+Drag your screenshot image
+
+Before committing:
+
+In the file name box, change it like this:
+
+screenshots/search.png
+
+GitHub will automatically create the folder screenshots for you.
+
+Then:
+
+Click Commit changes
+
+📌 Repeat for Second Image
+
+Again:
+
+Add file → Upload files →
+Rename to:
+
+screenshots/favorites.png
+
+Commit.
+
+🎯 That’s It
+
+Now your structure should look like:
+
+movie-explorer
+│
+├── index.html
+├── style.css
+├── script.js
+├── README.md
+└── screenshots
+     ├── search.png
+     └── favorites.png
+💡 Important Rule
+
+Always:
+
+✔ Commit file
+✔ Then create/upload another file
+
+Never switch pages without committing.
+
+🧠 Small Pro Tip
+
+If you accidentally lose text:
+
+Press browser back button — sometimes GitHub restores it.
+
+If you want, send me your GitHub repo link and I’ll check if everything is structured correctly 🔥
